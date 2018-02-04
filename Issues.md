@@ -1,0 +1,1 @@
+This is where we should talk about and agree on how to use the issues tracker in github
