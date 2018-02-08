@@ -1,5 +1,7 @@
 Location to track how much time we spent on what, useful for upcoming papers, use times or estimates of how long you took. Just want something to start figuring out time spent on project.
 ## Paul
+2/7/2018 - 7:00pm - Project 1
+
 2/6/2018 - 11:30am - 12:00pm - Meeting
 
 2/3-4/2018 - 7:00pm - 1:30am - Domain, General environment fixes, SSL stuff, GitHub organizational over hall for upcoming team meeting
@@ -8,6 +10,6 @@ Location to track how much time we spent on what, useful for upcoming papers, us
 
 2/1/2018 - Worked on website
 ## Phoebe
-2/6/2018 - 11:30am - 12:00pm - Meeting
+2/6/2018 - 11:30am - 12:00pm - Meeting - Time - Time - Project 1
 ## Gicelle
 2/6/2018 - 11:45am - 12:00pm - Meeting
