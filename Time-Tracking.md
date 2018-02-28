@@ -3,6 +3,7 @@ Location to track how much time we spent on what, useful for upcoming papers, us
 ### 2/27/2018
 
 12:00 pm - 1:15pm - Admin pages and Workflow investigation
+
 5:00 pm - 8:00pm - Quick bug fixes, ReadMe update, Discord webhook, CI
 
 
