@@ -1,6 +1,9 @@
 Location to track how much time we spent on what, useful for upcoming papers, use times or estimates of how long you took. Just want something to start figuring out time spent on project.
 ## Paul
-2/27/2018 - 12:00 pm - 1:15pm - Admin pages and Workflow investigation
+2/27/2018
+12:00 pm - 1:15pm - Admin pages and Workflow investigation
+5:00 pm - 8:00pm - Quick bug fixes, ReadMe update, Discord webhook, CI
+
 
 2/7/2018 - 7:00pm - Project 1
 
