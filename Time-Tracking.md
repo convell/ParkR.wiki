@@ -24,6 +24,9 @@ Location to track how much time we spent on what, useful for upcoming papers, us
 
 ## Chase
 2/6/2018 - 11:30am - 12:00pm - Meeting
+3/3/2018 - 2:00pm - 4:00pm - Meeting
+3/3/2018 - 6:00pm-8:00pm - Payment implementation
+3/4/2018 - 3:00pm - 7:00pm - Payment implementation
 
 2/1/2018 - Worked on website
 ## Phoebe
