@@ -1,3 +1,5 @@
+**---STILL A WORK IN PROGRESS, WILL REMOVE THIS COMMENT WHEN MERGED WITH SANDBOX---**
+
 From the perspective of the front-end, include the following lines wherever the payment will be collected:
 `
   <form action="/process/" method="POST">{% csrf_token %}
@@ -13,3 +15,7 @@ From the perspective of the front-end, include the following lines wherever the 
     </script>
   </form>
 `
+
+You can assign a value to "data-amount" from anywhere (front or back end) as this is not where the actual value charged is pulled from, but this is what will show the price being charged to the customer. That chunk completely takes care of the front-end.
+
+From the back-end, you will need to call the "process" function (which should already be included in "views.py") from the function to serve the next page and pass it ARGS. It will return the status of the transaction.
