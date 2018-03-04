@@ -18,7 +18,22 @@ From the perspective of the front-end, include the following lines wherever the 
 
 You can assign a value to "data-amount" from anywhere (front or back end) as this is not where the actual value charged is pulled from, but this is what will show the price being charged to the customer. That chunk completely takes care of the front-end.
 
-From the back-end, you will need to call the "process" function (which should already be included in "views.py") from the function to serve the next page and pass it ARGS. It will return the status of the transaction.
+From the back-end, you will need to call the "processPayment" function from "payment/functions.py" to serve the next page and pass it the token of the pre-authorized charge and the server-side cost. It will return the status of the transaction. Example usage in your "views.py":
+```
+from payment.functions import *
+
+# Your views #
+
+def someView(request):
+    cost = arr['cost']
+    token = request.POST['stripeToken']
+
+    # Your other view code #
+
+    chargeFlag = processPayment(token,cost)
+    if chargeFlag:
+        render(request, thePage, chargeFlag)
+```
 
 Relevant help docs from Stripe:
 * Command to install Stripe - https://stripe.com/docs/libraries
