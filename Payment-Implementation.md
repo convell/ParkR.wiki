@@ -21,6 +21,7 @@ You can assign a value to "data-amount" from anywhere (front or back end) as thi
 From the back-end, you will need to call the "process" function (which should already be included in "views.py") from the function to serve the next page and pass it ARGS. It will return the status of the transaction.
 
 Relevant help docs from Stripe:
+* Command to install Stripe - https://stripe.com/docs/libraries
 * Test card numbers - https://stripe.com/docs/testing
 * Front-end code - https://stripe.com/docs/checkout
 * Back-end code - https://stripe.com/docs/api#create_charge
