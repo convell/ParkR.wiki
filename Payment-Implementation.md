@@ -19,3 +19,8 @@ From the perspective of the front-end, include the following lines wherever the 
 You can assign a value to "data-amount" from anywhere (front or back end) as this is not where the actual value charged is pulled from, but this is what will show the price being charged to the customer. That chunk completely takes care of the front-end.
 
 From the back-end, you will need to call the "process" function (which should already be included in "views.py") from the function to serve the next page and pass it ARGS. It will return the status of the transaction.
+
+Relevant help docs from Stripe:
+* Test card numbers - https://stripe.com/docs/testing
+* Front-end code - https://stripe.com/docs/checkout
+* Back-end code - https://stripe.com/docs/api#create_charge
