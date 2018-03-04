@@ -1,7 +1,7 @@
-**---STILL A WORK IN PROGRESS, WILL REMOVE THIS COMMENT WHEN MERGED WITH SANDBOX---**
+***STILL A WORK IN PROGRESS, WILL REMOVE THIS COMMENT WHEN MERGED WITH SANDBOX***
 
 From the perspective of the front-end, include the following lines wherever the payment will be collected:
-`
+```
   <form action="/process/" method="POST">{% csrf_token %}
     <script
       src="https://checkout.stripe.com/checkout.js" class="stripe-button"
@@ -14,7 +14,7 @@ From the perspective of the front-end, include the following lines wherever the 
       data-locale="auto">
     </script>
   </form>
-`
+```
 
 You can assign a value to "data-amount" from anywhere (front or back end) as this is not where the actual value charged is pulled from, but this is what will show the price being charged to the customer. That chunk completely takes care of the front-end.
 
