@@ -2,7 +2,7 @@
 
 ### Pre-requisites
 Put the following at the top of any "views.py" that will be handling payments.
-IS MY VIEW FILE ACCESSIBLE BY OTHER FOLDERS ALREADY?
+`from payment.functions import createPayment`
 
 Ensure your local machine has the Stripe API library. The following uses "pip" to install it: `pip install --upgrade stripe`
 
